@@ -1,0 +1,452 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO -->
+  <title>Aesthetics Clinic Kingston upon Thames | It’s Me and You</title>
+  <meta name="description" content="It’s Me and You Clinic in Kingston upon Thames, Surrey. Anti-ageing skincare, microneedling and skin boosters. Call +44 7754 339478 to book." />
+  <!-- TODO: Update canonical to the live custom domain after launch -->
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="It’s Me and You Clinic | Aesthetics Clinic in Kingston upon Thames" />
+  <meta property="og:description" content="Anti-ageing skincare in Kingston upon Thames, Surrey. Call or email to enquire." />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="https://example.com/assets/hero.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="It’s Me and You Clinic | Kingston upon Thames" />
+  <meta name="twitter:description" content="Aesthetics clinic in Kingston upon Thames, Surrey. Call to book." />
+  <meta name="twitter:image" content="https://example.com/assets/hero.webp" />
+
+  <!-- Lightweight icon (no extra file needed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs/%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b2f3a'/%3E%3Cpath d='M20 36c8 10 16 10 24 0' fill='none' stroke='%23f3efe8' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M22 26c2-2 5-2 7 0' fill='none' stroke='%23f3efe8' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M35 26c2-2 5-2 7 0' fill='none' stroke='%23f3efe8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <link rel="preload" as="image" href="assets/hero.webp" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"MedicalClinic",
+    "name":"It's Me and You Clinic",
+    "url":"https://itsmeandyou.co.uk/",
+    "telephone":"+447754339478",
+    "email":"info@itsmeandyou.co.uk",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"50 Canbury Park Rd, Floor 0, Siddeley House",
+      "addressLocality":"Kingston upon Thames",
+      "postalCode":"KT2 6LX",
+      "addressCountry":"GB"
+    },
+    "areaServed":["Kingston upon Thames","Surrey","London"],
+    "aggregateRating":{
+      "@type":"AggregateRating",
+      "ratingValue":"5.0",
+      "reviewCount":"29"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity":[
+      {
+        "@type":"Question",
+        "name":"Where is It’s Me and You Clinic located?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"The clinic is located at 50 Canbury Park Rd (Floor 0, Siddeley House), Kingston upon Thames, KT2 6LX, United Kingdom."
+        }
+      },
+      {
+        "@type":"Question",
+        "name":"How do I book an appointment?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"Appointments are recommended. Call +44 7754 339478 or email info@itsmeandyou.co.uk to enquire and book."
+        }
+      },
+      {
+        "@type":"Question",
+        "name":"Do you accept card and mobile payments?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"Yes. Public listing details indicate credit cards, debit cards and NFC mobile payments are accepted."
+        }
+      },
+      {
+        "@type":"Question",
+        "name":"Do you offer microneedling and skin boosters?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"Public reviews mention microneedling and skin booster treatments. Please contact the clinic to confirm suitability and availability."
+        }
+      },
+      {
+        "@type":"Question",
+        "name":"What areas do you serve?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"The clinic serves clients in Kingston upon Thames, Surrey and London."
+        }
+      },
+      {
+        "@type":"Question",
+        "name":"Do you have toilets on site?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"Yes. Public listing details include toilet facilities, including gender-neutral toilets."
+        }
+      },
+      {
+        "@type":"Question",
+        "name":"What is the quickest way to get in touch?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"Calling is the fastest option: +44 7754 339478. You can also email info@itsmeandyou.co.uk."
+        }
+      },
+      {
+        "@type":"Question",
+        "name":"How do I get directions?",
+        "acceptedAnswer":{
+          "@type":"Answer",
+          "text":"Tap “Get Directions” to open Google Maps and navigate to 50 Canbury Park Rd, Kingston upon Thames, KT2 6LX."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar" role="banner">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="It's Me and You Clinic home">
+        <img class="brand__logo" src="assets/logo.webp" alt="It's Me and You Clinic logo" width="40" height="40" />
+        <div class="brand__text">
+          <div class="brand__name">It’s Me and You Clinic</div>
+          <div class="brand__tag">Aesthetics clinic • Kingston upon Thames</div>
+        </div>
+      </a>
+
+      <div class="topbar__actions">
+        <a class="pill pill--ghost" href="tel:+447754339478" aria-label="Call It's Me and You Clinic">Call</a>
+        <a class="pill" href="#contact" aria-label="Jump to contact section">Enquire</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-label="Hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="kicker">Aesthetics Clinic in Kingston upon Thames, Surrey</p>
+          <h1>Advanced skincare &amp; aesthetics in Kingston upon Thames</h1>
+          <p class="lede">
+            A local clinic focused on anti-ageing and rejuvenation concerns, with a calm, professional setting in Siddeley House.
+          </p>
+
+          <div class="cta-row" role="group" aria-label="Primary actions">
+            <a class="btn btn--primary" href="tel:+447754339478">Call now</a>
+            <a class="btn btn--secondary" href="mailto:info@itsmeandyou.co.uk">Email</a>
+            <a class="btn btn--ghost" href="https://maps.app.goo.gl/nBUK3v8C7FiJ9H3K7" target="_blank" rel="noopener">Get directions</a>
+          </div>
+
+          <div class="trust" aria-label="Trust signals">
+            <div class="trust__item">
+              <div class="trust__big">5.0</div>
+              <div class="trust__small">Google rating (29 reviews)</div>
+            </div>
+            <div class="trust__item">
+              <div class="trust__big">Appointments</div>
+              <div class="trust__small">Recommended</div>
+            </div>
+            <div class="trust__item">
+              <div class="trust__big">Payments</div>
+              <div class="trust__small">Card + NFC mobile</div>
+            </div>
+          </div>
+
+          <div class="quicklinks" aria-label="Quick links">
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#faq">FAQs</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div class="hero__media" aria-label="Clinic hero image">
+          <img
+            src="assets/hero.webp"
+            alt="It’s Me and You Clinic in Kingston upon Thames"
+            width="1200"
+            height="800"
+            decoding="async"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services" aria-label="Services">
+      <div class="container">
+        <div class="section__head">
+          <h2>Popular treatments &amp; services</h2>
+          <p class="muted">
+            Based on public information and review mentions. For the best fit and availability, please call or email.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Anti-ageing skincare</h3>
+            <p>Support for concerns such as fine lines, wrinkles, sun damage and volume loss (as described publicly).</p>
+          </article>
+          <article class="card">
+            <h3>Microneedling</h3>
+            <p>Public reviews mention microneedling with visible results noted by clients.</p>
+          </article>
+          <article class="card">
+            <h3>Skin boosters</h3>
+            <p>Public reviews mention skin booster treatments and positive skin feedback afterwards.</p>
+          </article>
+        </div>
+
+        <div class="notice">
+          <strong>Tip:</strong> Want the fastest response? Call
+          <a href="tel:+447754339478">+44 7754 339478</a>.
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section--alt" id="gallery" aria-label="Gallery">
+      <div class="container">
+        <div class="section__head">
+          <h2>Clinic gallery</h2>
+          <p class="muted">A quick look at the clinic environment and brand visuals.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery__item">
+            <img src="assets/g1.webp" alt="Inside It’s Me and You Clinic in Kingston upon Thames" width="1200" height="900" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/g2.webp" alt="Aesthetics clinic setting at It’s Me and You Clinic, Kingston upon Thames" width="1200" height="900" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/g3.webp" alt="Clinic photo from It’s Me and You Clinic in Kingston upon Thames" width="1200" height="900" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+
+        <p class="micro muted">
+          Note: Your current <code>hero.webp</code> and <code>g2.webp</code> are large (1–2MB+). For best speed and SEO, compress them to ~200–350KB each.
+        </p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-label="About">
+      <div class="container split">
+        <div>
+          <h2>About It’s Me and You Clinic</h2>
+          <p>
+            At our clinic, we have a team of experienced anti-aging specialists with a medical background who are dedicated to helping patients
+            achieve a more youthful and rejuvenated appearance. Treatments are designed to address a wide range of concerns and are tailored to individual needs.
+          </p>
+
+          <div class="bullets">
+            <div class="bullet">
+              <div class="bullet__title">Service area</div>
+              <div class="bullet__text">Kingston upon Thames • Surrey • London</div>
+            </div>
+            <div class="bullet">
+              <div class="bullet__title">Amenities</div>
+              <div class="bullet__text">Toilet facilities (including gender-neutral toilets)</div>
+            </div>
+            <div class="bullet">
+              <div class="bullet__title">Planning</div>
+              <div class="bullet__text">Appointments recommended</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel" aria-label="Quick contact panel">
+          <h3>Enquire today</h3>
+          <p class="muted">Tap to call or email. We’ll connect you directly with the clinic.</p>
+
+          <div class="panel__cta">
+            <a class="btn btn--primary btn--full" href="tel:+447754339478">Call +44 7754 339478</a>
+            <a class="btn btn--secondary btn--full" href="mailto:info@itsmeandyou.co.uk">Email info@itsmeandyou.co.uk</a>
+            <a class="btn btn--ghost btn--full" href="https://maps.app.goo.gl/nBUK3v8C7FiJ9H3K7" target="_blank" rel="noopener">Get directions</a>
+          </div>
+
+          <div class="panel__meta">
+            <div><strong>Address</strong><br />50 Canbury Park Rd, Floor 0, Siddeley House<br />Kingston upon Thames, KT2 6LX</div>
+            <div><strong>Website</strong><br /><a href="https://itsmeandyou.co.uk/" target="_blank" rel="noopener">itsmeandyou.co.uk</a></div>
+            <div><strong>Also listed</strong><br /><a href="https://glowday.com" target="_blank" rel="noopener">glowday.com</a></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section--alt" id="reviews" aria-label="Reviews">
+      <div class="container">
+        <div class="section__head">
+          <h2>What clients say</h2>
+          <p class="muted">Short highlights from public Google reviews (truncated).</p>
+        </div>
+
+        <div class="quotes">
+          <blockquote class="quote">
+            <p>“I’ve had my first microneedling… the results are already showing… extremely knowledgeable practitioner.”</p>
+            <footer>Public Google review (excerpt)</footer>
+          </blockquote>
+
+          <blockquote class="quote">
+            <p>“Amazing clinic… had a skin booster… quick, painless… I’ll be back for more treatments.”</p>
+            <footer>Public Google review (excerpt)</footer>
+          </blockquote>
+        </div>
+
+        <a class="link" href="https://maps.app.goo.gl/nBUK3v8C7FiJ9H3K7" target="_blank" rel="noopener">View the Google listing</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-label="Frequently asked questions">
+      <div class="container">
+        <div class="section__head">
+          <h2>FAQs</h2>
+          <p class="muted">Quick answers based on publicly listed information.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Where is the clinic located?</summary>
+            <p>50 Canbury Park Rd (Floor 0, Siddeley House), Kingston upon Thames, KT2 6LX, United Kingdom.</p>
+          </details>
+
+          <details>
+            <summary>How do I book an appointment?</summary>
+            <p>Appointments are recommended. Call <a href="tel:+447754339478">+44 7754 339478</a> or email <a href="mailto:info@itsmeandyou.co.uk">info@itsmeandyou.co.uk</a>.</p>
+          </details>
+
+          <details>
+            <summary>Do you accept card and NFC mobile payments?</summary>
+            <p>Yes. Public listing details indicate credit cards, debit cards and NFC mobile payments are accepted.</p>
+          </details>
+
+          <details>
+            <summary>Do you offer microneedling and skin boosters?</summary>
+            <p>Public reviews mention microneedling and skin booster treatments. Please contact the clinic to confirm suitability and availability.</p>
+          </details>
+
+          <details>
+            <summary>What areas do you serve?</summary>
+            <p>Kingston upon Thames, Surrey and London.</p>
+          </details>
+
+          <details>
+            <summary>Do you have toilets on site?</summary>
+            <p>Yes. Public listing details include toilet facilities and gender-neutral toilets.</p>
+          </details>
+
+          <details>
+            <summary>What is the fastest way to get in touch?</summary>
+            <p>Call <a href="tel:+447754339478">+44 7754 339478</a> for the quickest response.</p>
+          </details>
+
+          <details>
+            <summary>How do I get directions?</summary>
+            <p>Tap <a href="https://maps.app.goo.gl/nBUK3v8C7FiJ9H3K7" target="_blank" rel="noopener">Get directions</a> to open Google Maps.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact" aria-label="Contact">
+      <div class="container contact">
+        <div class="contact__card">
+          <h2>Contact</h2>
+
+          <div class="contact__grid">
+            <div>
+              <div class="contact__label">Phone</div>
+              <a class="contact__value" href="tel:+447754339478">+44 7754 339478</a>
+            </div>
+            <div>
+              <div class="contact__label">Email</div>
+              <a class="contact__value" href="mailto:info@itsmeandyou.co.uk">info@itsmeandyou.co.uk</a>
+            </div>
+            <div>
+              <div class="contact__label">Address</div>
+              <div class="contact__value">
+                50 Canbury Park Rd, Floor 0, Siddeley House<br />
+                Kingston upon Thames, KT2 6LX
+              </div>
+            </div>
+            <div>
+              <div class="contact__label">Web</div>
+              <div class="contact__value">
+                <a href="https://itsmeandyou.co.uk/" target="_blank" rel="noopener">itsmeandyou.co.uk</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn btn--primary" href="tel:+447754339478">Call now</a>
+            <a class="btn btn--secondary" href="mailto:info@itsmeandyou.co.uk">Email</a>
+            <a class="btn btn--ghost" href="https://maps.app.goo.gl/nBUK3v8C7FiJ9H3K7" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+
+        <div class="map" aria-label="Map">
+          <iframe
+            title="Map to It’s Me and You Clinic"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=50%20Canbury%20Park%20Rd,%20Kingston%20upon%20Thames%20KT2%206LX&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <strong>It’s Me and You Clinic</strong>
+        <div class="muted">Aesthetics clinic in Kingston upon Thames, Surrey.</div>
+      </div>
+      <div class="footer__right">
+        <a href="#top">Back to top</a>
+        <a href="https://maps.app.goo.gl/nBUK3v8C7FiJ9H3K7" target="_blank" rel="noopener">Google Maps</a>
+        <a href="https://itsmeandyou.co.uk/" target="_blank" rel="noopener">Website</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile CTA -->
+  <div class="sticky" role="navigation" aria-label="Quick actions">
+    <a class="sticky__btn sticky__btn--call" href="tel:+447754339478">Call now</a>
+    <a class="sticky__btn" href="https://maps.app.goo.gl/nBUK3v8C7FiJ9H3K7" target="_blank" rel="noopener">Directions</a>
+  </div>
+</body>
+</html>
